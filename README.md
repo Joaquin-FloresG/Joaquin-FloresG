@@ -32,4 +32,4 @@ I bridge **biomedical engineering** (medical imaging, instrumentation, and clini
 
 [![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=Joaquin-FloresG&theme=highcontrast)](https://git.io/streak-stats)
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Joaquin-FloresG&layout=compact&theme=tokyonight)
+![Tech Stack](https://skillicons.dev/icons?i=python,matlab,r,cpp,git,arduino,raspberrypi)
